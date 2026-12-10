@@ -1,4 +1,4 @@
+// Settings are read from environment variables so the Yelp key never lives in the code.
 module.exports = {
-    key: "YOUR_API_KEY_HERE",
-    client_secret: "YOUR_CLIENT_SECRET_HERE"
-}
+  yelpApiKey: process.env.YELP_API_KEY || process.env.TOKEN
+};
